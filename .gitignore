@@ -1,0 +1,75 @@
+# ignore environment variables
+.env
+.env.local
+.env.*.local
+
+# ignore qwen config (may contain sensitive data)
+.qwen/
+!.qwen/.env.example
+
+# ignore SSH keys
+.ssh/*
+
+!*.pub
+
+# ignore AWS credentials
+.aws/*
+
+# ignore Docker socket (host-specific)
+/var/run/docker.sock
+
+# ignore workspace and data directories (user-specific)
+/workspace/*
+/Volumes/DATA_SSD_1TB/*
+/workspace
+/Volumes
+
+# ignore IDE settings
+.idea/
+.vscode/
+
+# ignore OS files
+.DS_Store
+Thumbs.db
+
+# ignore build artifacts
+node_modules/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ignore temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ignore runtime data
+*.pid
+*.sess
+*.swp
+*~
+
+# ignore Docker files (optional)
+Dockerfile*
+docker-compose*.yml
+!docker-compose*.example.yml
+
+# ignore qwen memory files
+memory/
+.qwen/projects/
+
+# ignore logs and debug files
+logs/
+logs/*
+*.log.*
+
+# ignore cache directories
+.cache/
+cache/
+appcache/
+
+# ignore backup files
+*.bak
+*.backup
